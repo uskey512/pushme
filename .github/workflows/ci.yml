@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   linux:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       # A made-up topic: every action call below is a dry run.
       SELFTEST_TOPIC: pushme-selftest-topic-not-real
